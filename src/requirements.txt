@@ -1,0 +1,8 @@
+fonttools
+brotli
+skia-pathops
+uharfbuzz
+cairosvg
+numpy
+opencv-python-headless
+pillow
